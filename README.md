@@ -1,16 +1,22 @@
-## Hi there 👋
+# Sami Ur Rehman
 
-<!--
-**yakhero/yakhero** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Biotech student (BS Biotechnology, Virtual University of Pakistan, 2027) building software for synthetic biology and drug discovery. Founder of **Vironics AI**, an early-stage computational drug discovery startup.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it is |
+|---|---|
+| [CircuitLab](https://github.com/yakhero/circuitlab) | Browser sandbox for learning genetic circuit logic: build constructs from standard parts and test NOT, OR and AND gates. [Live demo](https://circuitlab-samibiotechvu-6346.vercel.app) |
+| [PasturePulse](https://github.com/yakhero/pasturepulse-spaceapps) | Grazing-rotation advice for yak herders in Shimshal, Gilgit-Baltistan, built on 25 years of NASA satellite and climate data and delivered as Roman Urdu SMS (NASA Space Apps 2026). |
+| [TenderLens AI](https://github.com/yakhero/tenderlens-ai) | Human-in-the-loop compliance copilot for Pakistani public tenders. The LLM extracts; tested Python decides. |
+| [ClearLens](https://github.com/yakhero/clearlens) | AI import-clearance and duty copilot for Pakistani clearing agents. |
+
+## Now
+
+**Learning:** computational protein design, through a self-study programme starting January 2027. Notebooks will be published here.
+
+**Community:** Outreach Committee Lead at RSG Pakistan, and contributor to iGEM Community projects.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/sami-biotech) · sami.biotech.vu@gmail.com
